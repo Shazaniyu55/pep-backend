@@ -1,4 +1,4 @@
-# Misau Backend Service Boilerplate
+# Pep-fitness Backend Service Boilerplate
 
 NestJS backend boilerplate for building modular services with TypeORM, PostgreSQL, Swagger, shared validation, response formatting, adapters, repositories, services, and transactional usecases.
 
